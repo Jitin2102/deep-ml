@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:53:17.238Z",
+  "generated_at": "2026-12-01T08:53:32.708Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -167,6 +167,19 @@
       "path": "problems/0121-vector-element-wise-sum",
       "first_solved_at": "2026-12-01T08:53:16.298Z",
       "last_pushed_at": "2026-12-01T08:53:16.298Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:83": {
+      "kind": "problem",
+      "id": "83",
+      "title": "Dot Product Calculator",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/83",
+      "path": "problems/0083-dot-product-calculator",
+      "first_solved_at": "2026-12-01T08:53:32.166Z",
+      "last_pushed_at": "2026-12-01T08:53:32.166Z",
       "language": "python",
       "lines": 5
     }
