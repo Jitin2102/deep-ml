@@ -10,5 +10,7 @@ def entropy_and_cross_entropy(P: list[float], Q: list[float]) -> tuple[float, fl
     cross_entropy = 0.0
     for i,j in zip(P,Q):
         if i > 0:
-         cross_entropy += (i * np.log(j))
+            cross_entropy += (i * np.log(j))
+    if i == 0:
+        return (0.0 ,round(float(-1 * cross_entropy),6) )
     return (round(float(-1 * entropy),6),round(float(-1 * cross_entropy),6)) 
