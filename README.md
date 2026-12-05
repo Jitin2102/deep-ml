@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**34** solved · 27 problems · 0 labs · 2 math · 5 intuition
+**35** solved · 27 problems · 0 labs · 3 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -46,6 +46,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-12-02 | [solution](math/0033-expectation-and-variance-algebra) |
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-02 | [solution](math/0034-least-squares-and-the-normal-equations) |
+| [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-05 | [solution](math/0010-matrix-multiplication) |
 
 ## Intuition
 
