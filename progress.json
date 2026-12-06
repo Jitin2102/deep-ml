@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:21:05.834Z",
+  "generated_at": "2026-12-06T02:51:07.857Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -512,6 +512,19 @@
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-12-05T20:19:25.376Z",
       "last_pushed_at": "2026-12-05T20:21:05.110Z"
+    },
+    "problem:100": {
+      "kind": "problem",
+      "id": "100",
+      "title": "Implement the Softsign Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/100",
+      "path": "problems/0100-implement-the-softsign-activation-function",
+      "first_solved_at": "2026-12-06T02:51:07.254Z",
+      "last_pushed_at": "2026-12-06T02:51:07.254Z",
+      "language": "python",
+      "lines": 4
     }
   }
 }
