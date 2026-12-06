@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:33:54.600Z",
+  "generated_at": "2026-12-06T03:35:55.882Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -535,9 +535,9 @@
       "url": "https://www.deep-ml.com/problems/48",
       "path": "problems/0048-implement-reduced-row-echelon-form-rref-function",
       "first_solved_at": "2026-12-06T03:30:18.997Z",
-      "last_pushed_at": "2026-12-06T03:33:54.110Z",
+      "last_pushed_at": "2026-12-06T03:35:55.393Z",
       "language": "python",
-      "lines": 24
+      "lines": 23
     }
   }
 }

@@ -1,5 +1,4 @@
 import numpy as np
-
 def rref(matrix, tol=1e-10):
     A = np.array(matrix, dtype=np.float64, copy=True)
     if A.size == 0:
