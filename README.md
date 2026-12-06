@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**44** solved · 29 problems · 0 labs · 4 math · 11 intuition
+**45** solved · 29 problems · 0 labs · 4 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -59,6 +59,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-05 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-06 | [solution](intuition/fair-share-fair-share) |
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-05 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
+| [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-06 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-05 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-05 | [solution](intuition/match-score-match-score) |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-04 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
