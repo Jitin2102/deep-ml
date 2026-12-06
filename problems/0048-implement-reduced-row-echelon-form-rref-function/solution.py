@@ -16,10 +16,9 @@ def rref(matrix, tol=1e-10):
         if max_r != pivotRow:
             A[[pivotRow, max_r]] = A[[max_r, pivotRow]]
         A[pivotRow] = A[pivotRow] / A[pivotRow, j]
-        for row in range(r):
-            if row != pivotRow and abs(A[row, j]) > tol:
-                A[row] -= A[row, j] * A[pivotRow]
+        for i in range(r):
+            if i != pivotRow and abs(A[i, j]) > tol:
+                A[i] -= A[i, j] * A[pivotRow]
         pivotRow += 1
     A[np.abs(A) <= tol] = 0.0
     return A
-
