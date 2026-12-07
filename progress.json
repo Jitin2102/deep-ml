@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:41:18.109Z",
+  "generated_at": "2026-12-07T03:46:12.186Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -588,6 +588,19 @@
       "path": "labs/0024-design-your-own-normalization-layer",
       "first_solved_at": "2026-12-07T03:41:18.832Z",
       "last_pushed_at": "2026-12-07T03:41:18.832Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:grade-calculator": {
+      "kind": "intuition",
+      "id": "grade-calculator",
+      "title": "Grade calculator",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/grade-calculator",
+      "path": "intuition/grade-calculator-grade-calculator",
+      "first_solved_at": "2026-12-07T03:46:13.395Z",
+      "last_pushed_at": "2026-12-07T03:46:13.395Z",
       "language": "python",
       "lines": 7
     }
