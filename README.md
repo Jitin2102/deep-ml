@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**45** solved · 29 problems · 0 labs · 4 math · 12 intuition
+**46** solved · 29 problems · 1 labs · 4 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -41,6 +41,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Determinant of a 4x4 Matrix using Laplace's Expansion (hard)](https://www.deep-ml.com/problems/13) | hard | 2026-11-04 | [solution](problems/0013-determinant-of-a-4x4-matrix-using-laplace-s-expansion-hard) |
 | [Singular Value Decomposition (SVD) of 2x2 Matrix](https://www.deep-ml.com/problems/12) | hard | 2026-10-28 | [solution](problems/0012-singular-value-decomposition-svd-of-2x2-matrix) |
 | [Two-Sample T-Test Implementation](https://www.deep-ml.com/problems/211) | hard | 2026-11-30 | [solution](problems/0211-two-sample-t-test-implementation) |
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Design Your Own Normalization Layer](https://www.deep-ml.com/labs/24) | easy | 2026-12-07 | [solution](labs/0024-design-your-own-normalization-layer) |
 
 ## Math
 
