@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:20:31.341Z",
+  "generated_at": "2026-12-09T16:25:56.302Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -655,6 +655,19 @@
       "last_pushed_at": "2026-12-09T04:27:05.691Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:1058": {
+      "kind": "problem",
+      "id": "1058",
+      "title": "Random Train/Validation/Test Split with Shuffling",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1058",
+      "path": "problems/1058-random-train-validation-test-split-with-shuffling",
+      "first_solved_at": "2026-12-09T16:25:50.596Z",
+      "last_pushed_at": "2026-12-09T16:25:50.596Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
