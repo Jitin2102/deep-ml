@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:37:23.303Z",
+  "generated_at": "2026-12-10T09:39:48.700Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -694,6 +694,19 @@
       "last_pushed_at": "2026-12-10T09:37:22.884Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:2321": {
+      "kind": "problem",
+      "id": "2321",
+      "title": "Sort a Table and Take the Top Rows per Group",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2321",
+      "path": "problems/2321-sort-a-table-and-take-the-top-rows-per-group",
+      "first_solved_at": "2026-12-10T09:39:48.291Z",
+      "last_pushed_at": "2026-12-10T09:39:48.291Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
