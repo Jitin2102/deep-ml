@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**57** solved · 34 problems · 1 labs · 4 math · 18 intuition
+**58** solved · 35 problems · 1 labs · 4 math · 18 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Add a Per-Group Average Column with GroupBy Transform](https://www.deep-ml.com/problems/1136) | easy | 2026-12-12 | [solution](problems/1136-add-a-per-group-average-column-with-groupby-transform) |
 | [Add Columns Computed from Other Columns](https://www.deep-ml.com/problems/2322) | easy | 2026-12-12 | [solution](problems/2322-add-columns-computed-from-other-columns) |
 | [Calculate Cosine Similarity Between Vectors](https://www.deep-ml.com/problems/76) | easy | 2026-12-01 | [solution](problems/0076-calculate-cosine-similarity-between-vectors) |
 | [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2026-12-02 | [solution](problems/0004-calculate-mean-by-row-or-column) |
