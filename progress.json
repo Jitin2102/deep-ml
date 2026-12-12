@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:30:01.384Z",
+  "generated_at": "2026-12-12T17:30:23.176Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -730,9 +730,9 @@
       "url": "https://www.deep-ml.com/problems/2322",
       "path": "problems/2322-add-columns-computed-from-other-columns",
       "first_solved_at": "2026-12-12T17:30:01.543Z",
-      "last_pushed_at": "2026-12-12T17:30:01.543Z",
+      "last_pushed_at": "2026-12-12T17:30:23.320Z",
       "language": "python",
-      "lines": 11
+      "lines": 9
     }
   }
 }

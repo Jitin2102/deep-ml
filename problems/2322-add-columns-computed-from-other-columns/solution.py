@@ -1,9 +1,7 @@
 import pandas as pd
 import numpy as np
 
-
 def add_order_columns(df, country_names):
-    """Return a copy of df with the columns total, size and country added."""
     out = df.copy()
     out["total"] = out["quantity"] * out["unit_price"]
     out["size"] = np.where(out["total"] >= 100, "large", "small")
