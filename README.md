@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**60** solved · 37 problems · 1 labs · 4 math · 18 intuition
+**61** solved · 38 problems · 1 labs · 4 math · 18 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -34,6 +34,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Random Train/Validation/Test Split with Shuffling](https://www.deep-ml.com/problems/1058) | easy | 2026-12-09 | [solution](problems/1058-random-train-validation-test-split-with-shuffling) |
 | [SELECT all rows](https://www.deep-ml.com/problems/1101) | easy | 2026-12-12 | [solution](problems/1101-select-all-rows) |
 | [Select Rows and Columns with Boolean Masks](https://www.deep-ml.com/problems/2320) | easy | 2026-12-10 | [solution](problems/2320-select-rows-and-columns-with-boolean-masks) |
+| [Select specific columns](https://www.deep-ml.com/problems/1102) | easy | 2026-12-12 | [solution](problems/1102-select-specific-columns) |
 | [Softmax Activation Function Implementation ](https://www.deep-ml.com/problems/23) | easy | 2026-11-04 | [solution](problems/0023-softmax-activation-function-implementation) |
 | [Sort a Table and Take the Top Rows per Group](https://www.deep-ml.com/problems/2321) | easy | 2026-12-10 | [solution](problems/2321-sort-a-table-and-take-the-top-rows-per-group) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-01 | [solution](problems/0121-vector-element-wise-sum) |
