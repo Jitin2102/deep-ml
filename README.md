@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**79** solved · 56 problems · 1 labs · 4 math · 18 intuition
+**80** solved · 57 problems · 1 labs · 4 math · 18 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -48,6 +48,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Sort a Table and Take the Top Rows per Group](https://www.deep-ml.com/problems/2321) | easy | 2026-12-10 | [solution](problems/2321-sort-a-table-and-take-the-top-rows-per-group) |
 | [Sort results with ORDER BY](https://www.deep-ml.com/problems/1104) | easy | 2026-12-12 | [solution](problems/1104-sort-results-with-order-by) |
 | [Tensor Puzzle: Extract the Diagonal](https://www.deep-ml.com/problems/1271) | easy | 2026-12-14 | [solution](problems/1271-tensor-puzzle-extract-the-diagonal) |
+| [Tensor Puzzle: First-Order Difference](https://www.deep-ml.com/problems/1275) | easy | 2026-12-14 | [solution](problems/1275-tensor-puzzle-first-order-difference) |
 | [Tensor Puzzle: Identity Matrix from Comparisons](https://www.deep-ml.com/problems/1272) | easy | 2026-12-14 | [solution](problems/1272-tensor-puzzle-identity-matrix-from-comparisons) |
 | [Tensor Puzzle: Ones Vector from First Principles](https://www.deep-ml.com/problems/1268) | easy | 2026-12-14 | [solution](problems/1268-tensor-puzzle-ones-vector-from-first-principles) |
 | [Tensor Puzzle: Outer Product via Broadcasting](https://www.deep-ml.com/problems/1270) | easy | 2026-12-14 | [solution](problems/1270-tensor-puzzle-outer-product-via-broadcasting) |
