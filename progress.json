@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:09:04.434Z",
+  "generated_at": "2026-12-14T01:13:38.601Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -902,6 +902,19 @@
       "last_pushed_at": "2026-12-14T01:09:03.930Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:2325": {
+      "kind": "problem",
+      "id": "2325",
+      "title": "Clean a Text Column",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2325",
+      "path": "problems/2325-clean-a-text-column",
+      "first_solved_at": "2026-12-14T01:13:38.236Z",
+      "last_pushed_at": "2026-12-14T01:13:38.236Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
