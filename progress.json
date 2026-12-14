@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:00:37.997Z",
+  "generated_at": "2026-12-14T01:09:04.434Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -887,6 +887,19 @@
       "path": "problems/1127-filter-group-and-aggregate-a-dataframe-top-10-by-metric",
       "first_solved_at": "2026-12-14T01:00:37.314Z",
       "last_pushed_at": "2026-12-14T01:00:37.314Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:2326": {
+      "kind": "problem",
+      "id": "2326",
+      "title": "Bin a Numeric Column into Labelled Groups",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2326",
+      "path": "problems/2326-bin-a-numeric-column-into-labelled-groups",
+      "first_solved_at": "2026-12-14T01:09:03.930Z",
+      "last_pushed_at": "2026-12-14T01:09:03.930Z",
       "language": "python",
       "lines": 7
     }
