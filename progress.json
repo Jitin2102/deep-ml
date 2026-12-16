@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:40:57.822Z",
+  "generated_at": "2026-12-16T00:42:41.753Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1084,6 +1084,19 @@
       "last_pushed_at": "2026-12-16T00:40:57.238Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:shared-interests": {
+      "kind": "intuition",
+      "id": "shared-interests",
+      "title": "Shared interests",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/shared-interests",
+      "path": "intuition/shared-interests-shared-interests",
+      "first_solved_at": "2026-12-16T00:42:41.175Z",
+      "last_pushed_at": "2026-12-16T00:42:41.175Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
