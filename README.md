@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**82** solved · 59 problems · 1 labs · 4 math · 18 intuition
+**83** solved · 59 problems · 1 labs · 4 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -95,6 +95,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2026-12-07 | [solution](intuition/average-growth-average-growth) |
 | [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-09 | [solution](intuition/running-average-average-on-the-go) |
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-12-07 | [solution](intuition/average-speed-average-speed) |
+| [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-16 | [solution](intuition/move-together-do-they-move-together) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-05 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-06 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-07 | [solution](intuition/grade-calculator-grade-calculator) |
