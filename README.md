@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**88** solved · 59 problems · 1 labs · 4 math · 24 intuition
+**89** solved · 59 problems · 1 labs · 4 math · 25 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -107,6 +107,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-17 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-05 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-05 | [solution](intuition/match-score-match-score) |
+| [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-17 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-04 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-05 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-16 | [solution](intuition/shared-interests-shared-interests) |

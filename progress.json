@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:04:51.988Z",
+  "generated_at": "2026-12-17T02:07:36.727Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1134,6 +1134,19 @@
       "path": "intuition/how-sure-how-sure-is-the-average",
       "first_solved_at": "2026-12-17T02:04:51.236Z",
       "last_pushed_at": "2026-12-17T02:04:51.236Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:odd-one-out": {
+      "kind": "intuition",
+      "id": "odd-one-out",
+      "title": "Odd one out",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/odd-one-out",
+      "path": "intuition/odd-one-out-odd-one-out",
+      "first_solved_at": "2026-12-17T02:07:33.096Z",
+      "last_pushed_at": "2026-12-17T02:07:33.096Z",
       "language": "python",
       "lines": 7
     }
