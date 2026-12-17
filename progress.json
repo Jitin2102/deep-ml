@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:07:36.727Z",
+  "generated_at": "2026-12-17T02:09:09.235Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1149,6 +1149,19 @@
       "last_pushed_at": "2026-12-17T02:07:33.096Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:two-thermometers": {
+      "kind": "intuition",
+      "id": "two-thermometers",
+      "title": "Two thermometers",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/two-thermometers",
+      "path": "intuition/two-thermometers-two-thermometers",
+      "first_solved_at": "2026-12-17T02:09:08.538Z",
+      "last_pushed_at": "2026-12-17T02:09:08.538Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
