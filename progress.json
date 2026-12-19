@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:16:08.985Z",
+  "generated_at": "2026-12-19T03:16:56.742Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1264,6 +1264,19 @@
       "path": "math/0040-logistic-regression-as-maximum-likelihood",
       "first_solved_at": "2026-12-19T03:16:05.183Z",
       "last_pushed_at": "2026-12-19T03:16:05.183Z"
+    },
+    "intuition:walk-downhill": {
+      "kind": "intuition",
+      "id": "walk-downhill",
+      "title": "Walk downhill",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/walk-downhill",
+      "path": "intuition/walk-downhill-walk-downhill",
+      "first_solved_at": "2026-12-19T03:16:53.097Z",
+      "last_pushed_at": "2026-12-19T03:16:53.097Z",
+      "language": "python",
+      "lines": 3
     }
   }
 }
