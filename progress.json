@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:27:51.639Z",
+  "generated_at": "2026-12-20T03:05:45.670Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1312,6 +1312,19 @@
       "path": "math/0114-bagging-variance-reduction-and-random-forests",
       "first_solved_at": "2026-12-19T03:27:48.106Z",
       "last_pushed_at": "2026-12-19T03:27:48.106Z"
+    },
+    "problem:18": {
+      "kind": "problem",
+      "id": "18",
+      "title": "Implement K-Fold Cross-Validation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/18",
+      "path": "problems/0018-implement-k-fold-cross-validation",
+      "first_solved_at": "2026-12-20T03:05:41.624Z",
+      "last_pushed_at": "2026-12-20T03:05:41.624Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
