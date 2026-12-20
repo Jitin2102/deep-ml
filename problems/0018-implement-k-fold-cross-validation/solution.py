@@ -1,7 +1,6 @@
+### numpy implementation of k-fold cross validation
 import numpy as np
-from typing import List, Tuple
-
-def k_fold_cross_validation(n_samples: int, k: int = 5, shuffle: bool = True) -> List[Tuple[List[int], List[int]]]:
+def k_fold_cross_validation(n_samples: int, k: int = 5, shuffle: bool = True) -> list[tuple[list[int], list[int]]]:
         idx  = np.arange(n_samples)
         if shuffle:
             np.random.shuffle(idx)
