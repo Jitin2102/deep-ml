@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:47:56.629Z",
+  "generated_at": "2026-12-21T01:53:07.589Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1338,6 +1338,19 @@
       "last_pushed_at": "2026-12-21T01:47:52.209Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:47": {
+      "kind": "problem",
+      "id": "47",
+      "title": "Implement Gradient Descent Variants with MSE Loss",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/47",
+      "path": "problems/0047-implement-gradient-descent-variants-with-mse-loss",
+      "first_solved_at": "2026-12-21T01:53:03.098Z",
+      "last_pushed_at": "2026-12-21T01:53:03.098Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
