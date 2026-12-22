@@ -1,5 +1,4 @@
 import numpy as np
-
 def calculate_auc(y_true, y_scores):
     y_true = np.asarray(y_true)
     y_scores = np.asarray(y_scores, dtype=float)
