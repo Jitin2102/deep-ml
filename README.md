@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**107** solved · 70 problems · 1 labs · 7 math · 29 intuition
+**108** solved · 70 problems · 1 labs · 8 math · 29 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -97,6 +97,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-02 | [solution](math/0034-least-squares-and-the-normal-equations) |
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-12-19 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-05 | [solution](math/0010-matrix-multiplication) |
+| [Nullspace Projection: Erasing a Linear Direction and What Survives](https://www.deep-ml.com/math-problems/1037) | medium | 2026-12-23 | [solution](math/1037-nullspace-projection-erasing-a-linear-direction-and-what-survives) |
 | [Orthogonality and Projections](https://www.deep-ml.com/math-problems/14) | medium | 2026-12-05 | [solution](math/0014-orthogonality-and-projections) |
 | [Bagging, Variance Reduction and Random Forests](https://www.deep-ml.com/math-problems/114) | hard | 2026-12-19 | [solution](math/0114-bagging-variance-reduction-and-random-forests) |
 | [Boosting: Learning Slowly from Residuals](https://www.deep-ml.com/math-problems/115) | hard | 2026-12-19 | [solution](math/0115-boosting-learning-slowly-from-residuals) |
