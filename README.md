@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**109** solved · 71 problems · 1 labs · 8 math · 29 intuition
+**110** solved · 71 problems · 1 labs · 8 math · 30 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -135,6 +135,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-17 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-19 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-16 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
+| [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-25 | [solution](intuition/which-words-matter-which-words-matter) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-09 | [solution](intuition/who-did-better-who-did-better) |
 
 ---
