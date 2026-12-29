@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**114** solved · 75 problems · 1 labs · 8 math · 30 intuition
+**115** solved · 75 problems · 1 labs · 8 math · 31 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -135,6 +135,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-16 | [solution](intuition/shared-interests-shared-interests) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-06 | [solution](intuition/the-billionaire-the-billionaire) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-05 | [solution](intuition/the-shadow-the-shadow) |
+| [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-29 | [solution](intuition/tenth-mention-the-tenth-mention) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-05 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-17 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-19 | [solution](intuition/walk-downhill-walk-downhill) |
