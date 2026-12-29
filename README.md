@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**115** solved · 75 problems · 1 labs · 8 math · 31 intuition
+**116** solved · 76 problems · 1 labs · 8 math · 31 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -17,6 +17,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average per group](https://www.deep-ml.com/problems/1108) | easy | 2026-12-12 | [solution](problems/1108-average-per-group) |
 | [Bin a Numeric Column into Labelled Groups](https://www.deep-ml.com/problems/2326) | easy | 2026-12-14 | [solution](problems/2326-bin-a-numeric-column-into-labelled-groups) |
 | [Binary Classification with Logistic Regression](https://www.deep-ml.com/problems/104) | easy | 2026-12-14 | [solution](problems/0104-binary-classification-with-logistic-regression) |
+| [Calculate Accuracy Score](https://www.deep-ml.com/problems/36) | easy | 2026-12-29 | [solution](problems/0036-calculate-accuracy-score) |
 | [Calculate Cosine Similarity Between Vectors](https://www.deep-ml.com/problems/76) | easy | 2026-12-01 | [solution](problems/0076-calculate-cosine-similarity-between-vectors) |
 | [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2026-12-02 | [solution](problems/0004-calculate-mean-by-row-or-column) |
 | [Calculate Root Mean Square Error (RMSE)](https://www.deep-ml.com/problems/71) | easy | 2026-11-05 | [solution](problems/0071-calculate-root-mean-square-error-rmse) |
