@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:35:37.902Z",
+  "generated_at": "2026-12-30T00:46:54.405Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1505,6 +1505,19 @@
       "last_pushed_at": "2026-12-29T03:35:33.595Z",
       "language": "python",
       "lines": 25
+    },
+    "intuition:direction-that-survives": {
+      "kind": "intuition",
+      "id": "direction-that-survives",
+      "title": "The direction that survives",
+      "difficulty": "easy",
+      "category": "Shapes in space",
+      "url": "https://www.deep-ml.com/intuition/direction-that-survives",
+      "path": "intuition/direction-that-survives-the-direction-that-survives",
+      "first_solved_at": "2026-12-30T00:46:53.555Z",
+      "last_pushed_at": "2026-12-30T00:46:53.555Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
