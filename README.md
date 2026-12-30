@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**118** solved · 77 problems · 1 labs · 8 math · 32 intuition
+**119** solved · 77 problems · 1 labs · 8 math · 33 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -135,6 +135,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-04 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-05 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-16 | [solution](intuition/shared-interests-shared-interests) |
+| [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-30 | [solution](intuition/best-direction-the-best-single-direction) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-06 | [solution](intuition/the-billionaire-the-billionaire) |
 | [The direction that survives](https://www.deep-ml.com/intuition/direction-that-survives) | easy | 2026-12-30 | [solution](intuition/direction-that-survives-the-direction-that-survives) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-05 | [solution](intuition/the-shadow-the-shadow) |
