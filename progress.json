@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:08:57.854Z",
+  "generated_at": "2026-12-31T08:11:15.802Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1544,6 +1544,19 @@
       "last_pushed_at": "2026-12-31T08:08:54.440Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:which-answer-preferred": {
+      "kind": "intuition",
+      "id": "which-answer-preferred",
+      "title": "Which answer do people prefer?",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/which-answer-preferred",
+      "path": "intuition/which-answer-preferred-which-answer-do-people-prefer",
+      "first_solved_at": "2026-12-31T08:11:12.356Z",
+      "last_pushed_at": "2026-12-31T08:11:12.356Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
